@@ -1,0 +1,93 @@
+/* ==========================================
+   AVATAR: THE FOUR NATIONS
+   MangoWM | Waybar
+   ========================================== */
+
+* {
+    font-family: "Monocraft", FontAwesome, sans-serif;
+    font-size: 11px;
+    font-weight: normal;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+/* Four Nations palette */
+@define-color bg rgba(37, 35, 51, 0);
+@define-color surface rgba(73, 67, 84, 0.45);
+@define-color fg #E8DCCB;
+
+@define-color water #8DB9D6;
+@define-color earth #A7C99B;
+@define-color fire #E77B68;
+@define-color air #E6A76B;
+/* Main bar */
+window#waybar {
+    background: @bg;
+    color: @fg;
+    min-height: 34px;
+}
+
+/* General module styling */
+#custom-peace,
+#workspaces,
+#window,
+#pulseaudio,
+#network,
+#memory,
+#temperature,
+#backlight,
+#language,
+#battery,
+#clock {
+    background: transparent;
+    padding: 0 7px;
+    color: @fg;
+}
+#custom-peace {
+    padding: 0 10px;
+}
+/* Hover */
+button:hover {
+    background: rgba(230, 167, 107, 0.12);
+    box-shadow: none;
+}
+/* ==========================================
+   THE FOUR NATIONS
+   ========================================== */
+
+/* Water Tribe: decorative workspace symbols */
+#custom-peace {
+    color: @water;
+}
+
+/* Fire Nation: window title */
+#window {
+    color: @fire;
+}
+
+/* Earth Kingdom: system information */
+#memory,
+#temperature,
+#backlight {
+    color: @earth;
+}
+
+/* Air Nomads: connectivity and time */
+#network,
+#clock {
+    color: @air;
+}
+
+/* Other system modules */
+#pulseaudio,
+#battery,
+#language {
+    color: @fg;
+}
+#custom-peace {
+    font-family: "Four Nations Icons";
+    font-size: 30px;
+    padding: 0 10px;
+    min-height: 40px;
+}
