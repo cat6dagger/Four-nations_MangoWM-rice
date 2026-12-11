@@ -4,7 +4,7 @@ A Four Nations-inspired Linux desktop setup built with **MangoWM** and **Waybar*
 
 ## 🌏 Preview
 
-![Four Nations MangoWM Desktop](screenshots/desktop.png)
+![Four Nations MangoWM Desktop](screenshots/MangoWM.png)
 
 
 ## The Four Nations
